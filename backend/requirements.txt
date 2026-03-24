@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+tesseract
+pytesseract
+opencv-python
+scikit-learn
+pandas
+joblib
+sqlalchemy
+psycopg2-binary
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv

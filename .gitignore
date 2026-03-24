@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+*.db
+backend/uploads/
+backend/test.db
+.DS_Store
+.vscode/
+frontend/dist/
+frontend/.eslintrc.cjs
